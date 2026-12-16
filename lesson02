@@ -1,0 +1,28 @@
+#include <iostream>
+#include <iomanip>
+ 
+using namespace std;
+ 
+int main() {
+    const double THUE_VAT = 0.08;
+    int q;
+    double p;
+ 
+    cout << "Nhap so luong (q): ";
+    cin >> q;
+    cout << "Nhap don gia (p): ";
+    cin >> p;
+ 
+    double S = q * p;
+    double VAT = THUE_VAT * S;
+    double T = S + VAT;
+ 
+    cout << fixed << setprecision(2);
+    cout << "\n--- HOA DON THANH TOAN ---\n";
+    cout << "Tam tinh (S): " << S << "\n";
+    cout << "Thue VAT (8%): " << VAT << "\n";
+    cout << "Tong tien (T): " << T << "\n";
+ 
+    return 0;
+}
+
